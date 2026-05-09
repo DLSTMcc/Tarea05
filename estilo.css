@@ -1,0 +1,62 @@
+body{
+
+    margin: 25px;
+    margin-top: 30px;
+    width: 95%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: white;
+
+    
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    background-color: white;
+    width: 100% ;
+    padding-top: 5px;
+    padding-right: 0;
+    
+}
+
+.menu ul{
+     list-style: none;
+     display: flex;
+     padding-left: 550px;
+    margin: 10px 0;
+}
+
+.menu li a{
+    position: relative;
+    top: -3px;
+    right: -5px;
+    
+}
+
+.menu a{
+    text-decoration: none;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+   
+.menu a:hover{
+    background-color: gold;
+    color: black;
+}
+h3{
+    color: blue;
+}
+
+img{
+    width: 230px;
+    margin: 20px auto;
+}
+
+main{
+    border: 8px solid black;
+}
+
+.sincolor{
+    color: black;
+}
+
